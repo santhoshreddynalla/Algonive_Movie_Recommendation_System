@@ -21,7 +21,7 @@ import numpy as np
 
 def download_nltk_resources():
     """Download all NLTK resources needed by this module."""
-    resources = ['vader_lexicon', 'punkt', 'stopwords', 'wordnet']
+    resources = ['vader_lexicon', 'punkt', 'punkt_tab', 'stopwords', 'wordnet']
     for resource in resources:
         try:
             nltk.download(resource, quiet=True)
